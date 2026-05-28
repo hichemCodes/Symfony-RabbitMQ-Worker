@@ -1,0 +1,10 @@
+.git
+.github
+.idea
+.vscode
+vendor
+var
+.env.local
+.env.*.local
+.php-cs-fixer.cache
+.phpunit.cache
