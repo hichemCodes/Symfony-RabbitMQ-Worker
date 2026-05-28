@@ -1,0 +1,10 @@
+/.env.local
+/.env.*.local
+/.php-cs-fixer.cache
+/.phpunit.cache/
+/.chrome-profile/
+/composer.phar
+/config/reference.php
+/vendor/
+/var/*
+!/var/.gitignore
