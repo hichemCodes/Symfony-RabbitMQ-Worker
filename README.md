@@ -208,17 +208,3 @@ migrations/              Schema PostgreSQL versionne
 tests/                   Tests fonctionnels et handler
 docker/                  Configuration Nginx
 ```
-
-## Publication Sur GitHub
-
-Après avoir créé un dépôt vide sur GitHub, depuis ce dossier :
-
-```bash
-git init -b main
-git add .
-git commit -m "Create Symfony RabbitMQ event processing service"
-git remote add origin https://github.com/VOTRE-COMPTE/event-processing-service.git
-git push -u origin main
-```
-
-Ne versionnez pas de secrets réels : utilisez `.env.local` pour toute valeur propre à votre machine ou à un déploiement.
